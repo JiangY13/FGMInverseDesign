@@ -1,7 +1,7 @@
 # Compatibility-Aware Morphology Learning for Mechanical-Acoustic Inverse Design of Functionally Graded Metamaterials
 This repository contains the datasets and analysis code used in this work.
 # Overview
-![Teaser](assets/teaser.png)
+![Teaser](teaser.png)
 # Abstract
 Functionally graded metamaterials offer a powerful route to spatially tailored properties and multifunctional performance. Their inverse design, however, remains challenging because spatially varying cellular topologies must remain geometrically compatible across neighboring regions, while multiphysics objectives often require time-consuming numerical evaluation. 
 In this work, we introduce a compatibility-aware morphology learning framework for the inverse design of functionally graded metamaterials under expensive multiphysics evaluation. 
